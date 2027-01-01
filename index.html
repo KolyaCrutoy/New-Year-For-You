@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061629">
+<meta name="description" content="Особенное новогоднее поздравление для папы">
+<title>С Новым годом, папа! ❄️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Great+Vibes&display=swap');
+
+:root{
+  --ice:#c9f1ff;--blue:#78d5ff;--deep:#061629;--glass:rgba(184,226,255,.085);
+  --line:rgba(199,237,255,.25);--text:#effaff;--muted:#b8d7e9;
+  --mx:0deg;--my:0deg;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh;overflow-x:hidden;color:var(--text);font-family:Manrope,system-ui,sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 13%,rgba(58,142,194,.34),transparent 42%),
+    radial-gradient(ellipse at 8% 68%,rgba(24,105,154,.24),transparent 35%),
+    radial-gradient(ellipse at 95% 88%,rgba(45,120,166,.2),transparent 32%),
+    linear-gradient(160deg,#040d1c 0%,#0a2540 48%,#061629 100%);
+  isolation:isolate;
+}
+body:before,body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
+body:before{
+  opacity:.19;background-image:radial-gradient(rgba(222,247,255,.85) .7px,transparent .9px);
+  background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 90%);
+}
+body:after{
+  opacity:.65;background:linear-gradient(110deg,transparent 20%,rgba(133,219,255,.035) 45%,transparent 70%);
+  animation:lightSweep 13s ease-in-out infinite alternate;
+}
+@keyframes lightSweep{to{transform:translateX(9%)}}
+.aurora{position:fixed;z-index:-1;top:-18vh;left:-25%;width:150%;height:55vh;pointer-events:none;
+  background:linear-gradient(100deg,transparent 10%,rgba(49,195,190,.10),rgba(104,172,255,.15),rgba(139,103,255,.08),transparent 90%);
+  filter:blur(48px);transform:rotate(-8deg);animation:aurora 14s ease-in-out infinite alternate}
+@keyframes aurora{to{transform:translate(5%,18px) rotate(5deg);opacity:.55}}
+.glow{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(95px);opacity:.2;pointer-events:none;z-index:-1}
+.glow.a{background:#4acbff;top:20%;left:-180px}.glow.b{background:#6c9dff;right:-180px;bottom:10%}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:8}
+.flake{position:absolute;top:-25px;color:#eafaff;text-shadow:0 0 9px #9fe5ff;will-change:transform;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(300deg)}}
+.wrap{position:relative;width:min(100% - 30px,690px);margin:auto;padding:clamp(24px,6vw,52px) 0 46px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;padding:9px 15px;border:1px solid var(--line);border-radius:99px;
+  background:rgba(190,232,255,.075);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  color:#c6edff;font-size:10px;font-weight:800;letter-spacing:2.5px;box-shadow:inset 0 1px rgba(255,255,255,.12),0 8px 30px #0002}
+.eyebrow i{font-style:normal;color:#fff;text-shadow:0 0 12px #a5e8ff}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(42px,10vw,76px);line-height:1.08;letter-spacing:-1.7px;
+  margin:25px 0 12px;background:linear-gradient(115deg,#fff 5%,#a9e7ff 35%,#fff 53%,#81cfff 75%,#fff 95%);
+  background-size:220%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 22px #76cfff35);animation:titleShine 8s linear infinite}
+@keyframes titleShine{to{background-position:220% center}}
+.subtitle{font-size:clamp(12px,3vw,15px);letter-spacing:1.3px;color:#c4e4f5}
+.year{margin:12px 0 0;font-size:15px;letter-spacing:10px;padding-left:10px;font-weight:800;color:#aee7ff;text-shadow:0 0 22px #75d5ff}
+.scene{height:300px;max-width:440px;margin:10px auto 22px;position:relative;perspective:850px;display:grid;place-items:center;overflow:visible}
+.scene-glow{position:absolute;width:210px;height:70px;bottom:23px;border-radius:50%;background:#69d8ff;filter:blur(42px);opacity:.25}
+.moon{position:absolute;top:27px;right:14%;width:53px;height:53px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff,#c8efff 48%,#83bddd 100%);
+  box-shadow:0 0 22px #b7edff8c,0 0 75px #7dcfff4d}
+.moon:after{content:"";position:absolute;width:49px;height:49px;left:14px;top:-7px;border-radius:50%;background:#0b2942}
+.starfield{position:absolute;inset:8px 0 0;background-image:radial-gradient(#e9faff 1px,transparent 1.7px),radial-gradient(#a7e4ff 1px,transparent 1.7px);
+  background-size:83px 79px,127px 113px;background-position:10px 12px,44px 37px;opacity:.6}
+.tree3d{position:relative;width:220px;height:255px;transform-style:preserve-3d;transform:rotateX(var(--my)) rotateY(var(--mx));transition:transform .25s ease-out;filter:drop-shadow(0 18px 23px #0006)}
+.tree-top{position:absolute;left:50%;top:0;transform:translateX(-50%) translateZ(22px);font-size:30px;color:#fff;text-shadow:0 0 8px white,0 0 24px #7de0ff,0 0 45px #63c8ff;animation:twinkle 1.8s ease-in-out infinite alternate;z-index:6}
+@keyframes twinkle{to{filter:brightness(1.65);transform:translateX(-50%) translateZ(22px) scale(1.15)}}
+.layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:solid transparent;border-right:solid transparent;
+  filter:drop-shadow(0 8px 7px #00152280);transform-style:preserve-3d}
+.layer:after{content:"";position:absolute;left:-100%;top:0;width:200%;height:100%;background:linear-gradient(115deg,rgba(255,255,255,.24),transparent 38%,rgba(0,0,0,.22));clip-path:polygon(50% 0,100% 100%,0 100%)}
+.l1{top:24px;border-left-width:43px;border-right-width:43px;border-bottom:83px solid #42a9a2;transform:translateX(-50%) translateZ(30px)}
+.l2{top:66px;border-left-width:65px;border-right-width:65px;border-bottom:100px solid #167e83;transform:translateX(-50%) translateZ(12px)}
+.l3{top:112px;border-left-width:89px;border-right-width:89px;border-bottom:112px solid #105965;transform:translateX(-50%) translateZ(-8px)}
+.trunk{position:absolute;top:220px;left:calc(50% - 13px);width:26px;height:34px;border-radius:3px;background:linear-gradient(90deg,#583c38,#b07a60 45%,#533a35);box-shadow:inset -5px 0 #0003}
+.garland{position:absolute;z-index:4;left:50%;top:55px;width:142px;height:150px;transform:translateX(-50%) translateZ(42px);border-radius:50%;
+  border-bottom:2px solid transparent;border-left:2px dotted #c6efff9c;border-right:2px dotted #c6efff9c;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.ornament{position:absolute;width:13px;height:13px;border-radius:50%;z-index:5;background:radial-gradient(circle at 30% 25%,white,#d8f5ff 25%,#5db6df 67%,#17618e);
+  box-shadow:0 0 12px #9ce5ff;transform:translateZ(55px);animation:orn 2.4s ease-in-out infinite alternate}
+@keyframes orn{to{filter:brightness(1.55);box-shadow:0 0 19px #b5efff}}
+.o1{top:91px;left:calc(50% - 4px)}.o2{top:133px;left:calc(50% - 54px);animation-delay:.4s}.o3{top:157px;left:calc(50% + 48px);animation-delay:.8s}.o4{top:191px;left:calc(50% - 25px);animation-delay:1.2s}.o5{top:204px;left:calc(50% + 63px);animation-delay:.6s}
+.snowbank{position:absolute;bottom:20px;width:100%;height:43px;border-radius:50%;background:linear-gradient(180deg,#e8faff,#8bc9e8 80%,#4a91b7);
+  box-shadow:0 10px 30px #54c7ff2b,inset 0 5px 10px #fff;transform:rotateX(62deg);opacity:.85}
+.side-tree{position:absolute;bottom:37px;width:55px;height:105px;opacity:.7;filter:drop-shadow(0 5px 5px #0005)}
+.side-tree:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#164d5a,#318c8a 55%,#0a394d);clip-path:polygon(50% 0,100% 55%,75% 55%,100% 82%,0 82%,25% 55%,0 55%)}
+.side-tree:after{content:"";position:absolute;left:23px;bottom:-10px;width:10px;height:24px;background:#70564c}
+.side-tree.left{left:5%;transform:scale(.8) rotateY(25deg)}.side-tree.right{right:5%;transform:scale(.68) rotateY(-25deg)}
+.glass{position:relative;padding:clamp(23px,5vw,34px) clamp(19px,5vw,34px);border:1px solid rgba(192,235,255,.25);border-radius:27px;
+  background:linear-gradient(135deg,rgba(211,243,255,.14),rgba(117,184,221,.045) 55%,rgba(208,239,255,.085));
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 24px 65px #0004,inset 0 1px 0 #ffffff35,inset 0 -1px 0 #bceaff12;
+  overflow:hidden}
+.glass:before{content:"";position:absolute;top:0;left:8%;right:8%;height:1px;background:linear-gradient(90deg,transparent,#e9fbff,transparent);opacity:.7}
+.glass:after{content:"";position:absolute;top:-70%;left:-40%;width:35%;height:230%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#fff1,transparent);pointer-events:none}
+.glass h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(21px,5vw,27px);font-weight:600;color:#d5f3ff;margin-bottom:15px;text-shadow:0 2px 20px #83d8ff36}
+.glass p{font-size:clamp(13px,3.3vw,15px);line-height:1.95;color:#d9edf8}
+.divider{width:105px;height:1px;margin:22px auto;background:linear-gradient(90deg,transparent,#c7efff,transparent);box-shadow:0 0 13px #8bdcff}
+.gift{margin:34px auto 29px}
+.gift-stage{width:122px;height:112px;margin:0 auto 9px;display:grid;place-items:center;perspective:500px}
+.gift-icon{display:block;font-size:75px;cursor:pointer;filter:drop-shadow(0 10px 18px #69cfff66);animation:giftFloat 2.7s ease-in-out infinite;transform-style:preserve-3d;transition:transform .35s}
+@keyframes giftFloat{50%{transform:translateY(-10px) rotateY(12deg) rotateZ(-4deg)}}
+.gift-icon:active{transform:scale(.9)}
+.gift p{font-size:13px;color:#c7e6f5}
+button{margin-top:17px;padding:14px 25px;border:1px solid #e6faff;border-radius:99px;background:linear-gradient(120deg,#a7e7ff,#f4fcff 55%,#a6e2ff);
+  color:#12344c;font:800 13px Manrope,sans-serif;box-shadow:0 8px 28px #83d8ff3d,inset 0 1px white;cursor:pointer;transition:transform .2s,box-shadow .2s}
+button:active{transform:scale(.96);box-shadow:0 3px 15px #83d8ff44}
+.message{display:none;margin-top:22px}
+.message.show{display:block;animation:reveal .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes reveal{from{opacity:0;transform:translateY(25px) scale(.97);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+.message h2{font-family:"Great Vibes",cursive;font-size:clamp(38px,9vw,49px);font-weight:400}
+.message p{line-height:2}
+.signature{margin-top:20px;font-family:"Great Vibes",cursive;font-size:42px;color:#d9f5ff;text-shadow:0 0 20px #82d7ff}
+.footer{margin-top:39px;color:#91b6cc;font-size:10px;letter-spacing:2px}
+.footer-mark{margin-top:12px;color:#c5efff;font-size:18px;text-shadow:0 0 15px #8bdcff}
+.sparkle{position:fixed;pointer-events:none;z-index:20;font-size:18px;animation:burst 1.8s ease-out forwards}
+@keyframes burst{0%{opacity:0;transform:translate3d(0,0,0) scale(.4) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translate3d(var(--x),var(--y),0) scale(1.2) rotate(160deg)}}
+@media(max-width:390px){.wrap{width:calc(100% - 24px);padding-top:24px}.scene{height:270px}.tree3d{transform:scale(.9) rotateX(var(--my)) rotateY(var(--mx))}.glass{border-radius:23px}.side-tree.left{left:0}.side-tree.right{right:0}}
+@media(hover:none){.tree3d{transition:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="aurora"></div><div class="glow a"></div><div class="glow b"></div><div class="snow" id="snow"></div>
+<main class="wrap">
+  <div class="eyebrow"><i>✧</i> ОСОБЕННОЕ ПОЗДРАВЛЕНИЕ <i>✧</i></div>
+  <h1>С Новым<br>годом, папа!</h1>
+  <div class="subtitle">Пусть этот год станет незабываемым</div>
+  <div class="year">2027</div>
+
+  <section class="scene" aria-label="Объёмная новогодняя ёлка в зимнем лесу">
+    <div class="starfield"></div><div class="moon"></div>
+    <div class="side-tree left"></div><div class="side-tree right"></div>
+    <div class="scene-glow"></div><div class="snowbank"></div>
+    <div class="tree3d" id="tree3d">
+      <div class="tree-top">✦</div><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+      <div class="garland"></div>
+      <span class="ornament o1"></span><span class="ornament o2"></span><span class="ornament o3"></span><span class="ornament o4"></span><span class="ornament o5"></span>
+      <div class="trunk"></div>
+    </div>
+  </section>
+
+  <section class="glass">
+    <h2>Дорогой папа! ❤️</h2>
+    <p>Поздравляю тебя с Новым годом! Пусть впереди тебя ждут только хорошие события, приятные встречи и множество поводов для улыбки.</p>
+    <div class="divider"></div>
+    <p>Желаю тебе крепкого здоровья, счастья, удачи, исполнения желаний и успехов во всех начинаниях. Пусть каждый день приносит что-то хорошее!</p>
+  </section>
+
+  <div class="gift">
+    <div class="gift-stage"><span class="gift-icon" id="giftIcon" role="button" tabindex="0" aria-label="Открыть подарок" onclick="openGift()">🎁</span></div>
+    <p>Для тебя приготовлен особенный сюрприз</p>
+    <button type="button" onclick="openGift()">Открыть подарок <span>✧</span></button>
+  </div>
+
+  <section class="glass message" id="message">
+    <h2>От всего сердца...</h2>
+    <p>Папа, спасибо тебе за всё, за поддержку, заботу и за то, что ты всегда рядом.<br><br>
+    Я очень ценю тебя и желаю, чтобы этот год подарил тебе как можно больше счастливых моментов.<br><br>
+    Пусть все трудности останутся в прошлом, а впереди будет только светлая и радостная жизнь!<br><br>
+    С Новым годом!</p>
+    <div class="signature">Твой сын ❤️</div>
+  </section>
+  <footer class="footer">СОЗДАНО С ЛЮБОВЬЮ · 2027<div class="footer-mark">✧ ❄ ✧</div></footer>
+</main>
+<script>
+(() => {
+  const snow = document.getElementById('snow');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Ограниченное число снежинок: плавнее работает на телефонах.
+  const count = reduced ? 8 : (window.innerWidth < 600 ? 24 : 38);
+  for (let i=0;i<count;i++){
+    const f=document.createElement('span'); f.className='flake';
+    f.textContent=Math.random()>.58?'❄':'·';
+    f.style.left=(Math.random()*100)+'%';
+    f.style.fontSize=(7+Math.random()*12)+'px';
+    f.style.opacity=(.35+Math.random()*.6).toFixed(2);
+    f.style.animationDuration=(8+Math.random()*10)+'s';
+    f.style.animationDelay=(-Math.random()*16)+'s';
+    f.style.setProperty('--drift',(Math.random()*90-45)+'px');
+    snow.appendChild(f);
+  }
+
+  window.openGift = function(){
+    const message=document.getElementById('message');
+    if(!message.classList.contains('show')){
+      message.classList.add('show');
+      document.getElementById('giftIcon').textContent='💝';
+      if(!reduced) confetti();
+    }
+    setTimeout(()=>message.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'}),120);
+  };
+
+  function confetti(){
+    const symbols=['✨','⭐','❄','💙','✧'];
+    const amount=window.innerWidth<600?22:36;
+    for(let i=0;i<amount;i++){
+      const p=document.createElement('span');p.className='sparkle';
+      p.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+      p.style.left=(8+Math.random()*84)+'vw';p.style.top=(15+Math.random()*35)+'vh';
+      p.style.setProperty('--x',(Math.random()*180-90)+'px');
+      p.style.setProperty('--y',(100+Math.random()*220)+'px');
+      p.style.animationDelay=(Math.random()*.25)+'s';
+      document.body.appendChild(p);setTimeout(()=>p.remove(),2200);
+    }
+  }
+
+  // Лёгкий 3D-параллакс: работает мышью и касанием, без тяжёлого WebGL.
+  const scene=document.querySelector('.scene');
+  const tree=document.getElementById('tree3d');
+  function tilt(x,y){
+    const r=scene.getBoundingClientRect();
+    const nx=(x-r.left)/r.width-.5, ny=(y-r.top)/r.height-.5;
+    tree.style.setProperty('--mx',(nx*15)+'deg');
+    tree.style.setProperty('--my',(-ny*9)+'deg');
+  }
+  if(!reduced){
+    scene.addEventListener('pointermove',e=>tilt(e.clientX,e.clientY),{passive:true});
+    scene.addEventListener('pointerleave',()=>{tree.style.setProperty('--mx','0deg');tree.style.setProperty('--my','0deg')},{passive:true});
+  }
+  document.getElementById('giftIcon').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+})();
+</script>
+</body>
+</html>
